@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="heading">Registration Form</h1>
+        <form action="/" method="post" id="reg_form" class="reg_form">
+            <div class="form_page">
+                <label for="">Username</label>
+                <input type="text" id="txt_username" class="form_input" placeholder="Enter your name" required>
+            </div>
+            <div class="form_page">
+                <label for="">Email</label>
+                <input type="email" name="" id="txt_email" class="txt_email" placeholder="Enter your email" required>
+            </div>
+            <div class="form_page">
+                <label for="">Password</label>
+                <input type="password" name="" id="txt_password" class="txt_password" placeholder="Enter your password" required>
+                
+            </div>
+            <div class="form_page">
+                <label for="">Type reset</label>
+                <input type="text" id="txt_reset" class="form_input" placeholder="Enter your reset id" required>
+            </div>
+            <div class="form_page">
+                <button class="reset_form" id="btn_reset">Reset Form</button>
+                <button class="submit_form" id="btn_submit">Submit Form</button>
+            </div>
+        </form>
+    </div>
+
+
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
